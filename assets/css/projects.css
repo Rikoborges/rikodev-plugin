@@ -1,0 +1,76 @@
+.rikodev-projects {
+    padding: 120px 20px;
+    background: linear-gradient(180deg, #0B0F19 0%, #020617 100%);
+    color: #F9FAFB;
+    text-align: center;
+}
+
+.rikodev-projects .rikodev-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* título */
+.rikodev-projects-title {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* texto */
+.rikodev-projects-text {
+    font-size: 18px;
+    color: #9CA3AF;
+    margin-bottom: 60px;
+}
+
+/* grid */
+.rikodev-projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* card */
+.rikodev-project-card {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* imagem fake (depois troca por real) */
+.rikodev-project-image {
+    height: 180px;
+    background: linear-gradient(135deg, #1F2937, #111827);
+}
+
+/* conteúdo */
+.rikodev-project-card h3 {
+    font-size: 18px;
+    margin: 15px 0 5px;
+}
+
+.rikodev-project-card p {
+    font-size: 14px;
+    color: #9CA3AF;
+    padding: 0 15px 20px;
+}
+
+/* hover premium */
+.rikodev-project-card:hover {
+    transform: translateY(-6px);
+    border-color: #3B82F6;
+}
+
+/* 📱 RESPONSIVO */
+@media (max-width: 768px) {
+
+    .rikodev-projects-title {
+        font-size: 28px;
+    }
+
+    .rikodev-projects-grid {
+        grid-template-columns: 1fr;
+    }
+}

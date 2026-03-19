@@ -1,0 +1,96 @@
+.rikodev-solution {
+    padding: 120px 20px;
+    background: linear-gradient(180deg, #0B0F19 0%, #020617 100%);
+    color: #F9FAFB;
+    text-align: center;
+    position: relative;
+}
+
+/* glow suave azul (volta esperança) */
+.rikodev-solution::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: #3B82F6;
+    filter: blur(140px);
+    opacity: 0.08;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.rikodev-solution .rikodev-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+}
+
+/* título */
+.rikodev-solution-title {
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* texto */
+.rikodev-solution-text {
+    font-size: 18px;
+    color: #9CA3AF;
+    margin-bottom: 60px;
+    line-height: 1.7;
+}
+
+/* grid fluido */
+.rikodev-solution-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+/* cards suaves */
+.rikodev-solution-item {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 18px 22px;
+    border-radius: 14px;
+    font-size: 15px;
+    backdrop-filter: blur(6px);
+    transition: all 0.3s ease;
+}
+
+/* hover premium */
+.rikodev-solution-item:hover {
+    transform: translateY(-4px);
+    border-color: #3B82F6;
+    color: #3B82F6;
+}
+
+/* CTA */
+.rikodev-solution-cta {
+    margin-top: 20px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .rikodev-solution-title {
+        font-size: 28px;
+    }
+
+    .rikodev-solution-text {
+        font-size: 16px;
+    }
+
+    .rikodev-solution-grid {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .rikodev-solution-item {
+        width: 100%;
+    }
+}

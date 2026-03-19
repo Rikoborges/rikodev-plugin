@@ -1,0 +1,55 @@
+.rikodev-service-card,
+.rikodev-project-card,
+.rikodev-problem-item,
+.rikodev-solution-item {
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+
+    transition: all 0.3s ease;
+}
+
+.rikodev-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.rikodev-hero,
+.rikodev-problem,
+.rikodev-solution,
+.rikodev-services,
+.rikodev-projects,
+.rikodev-cta {
+
+    border-radius: 24px;
+    margin: 30px auto;
+    max-width: 1200px;
+
+    overflow: hidden;
+
+    margin: 20px auto;
+}
+
+/* animation global*/
+
+/* estado inicial */
+.rikodev-service-card,
+.rikodev-project-card,
+.rikodev-problem-item,
+.rikodev-solution-item {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+/* quando aparece */
+.rikodev-visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.6s ease;
+}

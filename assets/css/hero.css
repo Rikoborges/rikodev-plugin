@@ -1,0 +1,148 @@
+/* 🔥 HERO BASE */
+.rikodev-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    background: radial-gradient(circle at top, #111827, #020617);
+    color: #F9FAFB;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* ✨ glow effect */
+.rikodev-hero::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: #3B82F6;
+    filter: blur(120px);
+    opacity: 0.15;
+    top: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 📦 container */
+.rikodev-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 🔥 TITLE */
+.rikodev-title {
+    font-size: 56px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+/* 💡 SUBTITLE */
+.rikodev-subtitle {
+    font-size: 22px;
+    color: #9CA3AF;
+    margin-bottom: 20px;
+}
+
+/* 🧠 DESCRIPTION */
+.rikodev-description {
+    font-size: 18px;
+    color: #D1D5DB;
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+/* 🚀 BENEFITS */
+.rikodev-benefits {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.rikodev-benefit {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.rikodev-benefit:hover {
+    border-color: #3B82F6;
+    color: #3B82F6;
+}
+
+/* 🔘 BUTTONS */
+.rikodev-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* 🔘 BASE BUTTON */
+.rikodev-btn {
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 16px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* 🔵 PRIMARY */
+.rikodev-btn-primary {
+    background: linear-gradient(135deg, #3B82F6, #2563EB);
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(59,130,246,0.3);
+}
+
+.rikodev-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(59,130,246,0.5);
+}
+
+/* ⚪ SECONDARY */
+.rikodev-btn-secondary {
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #E5E7EB;
+}
+
+.rikodev-btn-secondary:hover {
+    background: rgba(255,255,255,0.05);
+    border-color: #3B82F6;
+    color: #3B82F6;
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+
+    .rikodev-title {
+        font-size: 34px;
+    }
+
+    .rikodev-subtitle {
+        font-size: 18px;
+    }
+
+    .rikodev-description {
+        font-size: 16px;
+    }
+
+    .rikodev-buttons {
+        flex-direction: column;
+    }
+
+    .rikodev-btn {
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+}

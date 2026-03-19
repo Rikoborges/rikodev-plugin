@@ -1,0 +1,63 @@
+.rikodev-problem {
+    padding: 120px 20px;
+    background: linear-gradient(180deg, #020617 0%, #020617 60%, #0B0F19 100%);
+    color: #F9FAFB;
+    text-align: center;
+    position: relative;
+}
+
+/* container mais leve */
+.rikodev-problem .rikodev-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* título mais elegante */
+.rikodev-problem-title {
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* texto mais suave */
+.rikodev-problem-text {
+    font-size: 18px;
+    color: #9CA3AF;
+    margin-bottom: 60px;
+    line-height: 1.7;
+}
+
+/* GRID mais fluido */
+.rikodev-problem-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* CARDS MAIS “SOFT” */
+.rikodev-problem-item {
+    background: rgba(255,255,255,0.02);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 18px 24px;
+    border-radius: 14px;
+    font-size: 15px;
+    backdrop-filter: blur(6px);
+    transition: all 0.3s ease;
+}
+
+/* hover mais suave */
+.rikodev-problem-item:hover {
+    transform: translateY(-4px);
+    border-color: #ef4444;
+    color: #ef4444;
+}
+
+/* destaque final */
+.rikodev-problem-highlight {
+    margin-top: 60px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #ef4444;
+    opacity: 0.9;
+}
